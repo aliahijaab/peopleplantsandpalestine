@@ -22,7 +22,10 @@ summary: >
   research, collections and environmental education.
 
 themeAnnotations:
-  Land and Place
+  Land and Place: >
+    Provides locally situated research into Palestinian
+    ecological environments, biodiversity and
+    environmental conservation.
   
 ---
 ![Photo of PMNH](../images/palnature.png)
