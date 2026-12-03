@@ -11,19 +11,16 @@ tags:
   - land
   - arab-world
   - levant
-
 summary: >
   A book by Rami Zurayk examining the relationships
   between agriculture, food systems, rural livelihoods
   and political change in the Arab world.
-
 themeAnnotations:
   Land and Place: >
     Examines the political dimensions of agriculture,
     food sovereignty and rural livelihoods, providing
     a regional framework for understanding
     relationships between people and agricultural land.
-  
 ---
 ![Cover of Food, Farming, and Freedom](../images/zurayk.png)
 
