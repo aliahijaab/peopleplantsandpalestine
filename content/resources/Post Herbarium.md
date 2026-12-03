@@ -10,6 +10,9 @@ tags:
   - economic-botany
   - levant
 ---
+![Specimen from the Dodge Fern Collection](../images/post.png)
+
+<small><em>*Image credit*: AUB, Herbariums*</em></small>
 
 **Holding institution:** American University of Beirut (AUB),
 Natural History Museum
