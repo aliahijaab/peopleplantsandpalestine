@@ -1,8 +1,18 @@
 ---
-title: Name of collection or repository
+title: ""
+resourceType: collection
+image: ""
 tags:
   - collection
-  - repository-type
+summary: ""
+themeAnnotations:
+  Palestinian Ethnoecologies: ""
+  Diasporic Initiatives: ""
+  Traditional Knowledge: ""
+  Seed Stewardship: ""
+  Cultural Heritage and Memory: ""
+  Land and Place: ""
+  Botanical Collections and Archives: ""
 ---
 
 **Holding institution:**
