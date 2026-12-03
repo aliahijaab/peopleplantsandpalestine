@@ -22,6 +22,7 @@ themeAnnotations:
     a regional framework for understanding
     relationships between people and agricultural land.
 ---
+
 ![Cover of Food, Farming, and Freedom](../images/zurayk.png)
 
 <small><em>Image credit: Just World Books.</em></small>
