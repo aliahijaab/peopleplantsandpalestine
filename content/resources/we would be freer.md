@@ -7,6 +7,9 @@ tags:
   - land
   - indigenous-knowledge
 ---
+![Still from 'we would be freer'](../images/food-farming-freedom.jpg)
+
+<small><em>*Image credit: (https://www.rananazzal.com/we-would-be-freer)*</em></small>
 
 **Alternative title:** بنكون اكتر احرار
 
