@@ -1,7 +1,5 @@
 ---
 title: Palestinian Ethnoecologies
-tags:
-  - ethnoecology
 ---
 
 *How do Palestinians know, experience and interact with their ecological environments?*
