@@ -18,5 +18,9 @@ Resources bring archival and cultural heritage perspectives into conversation wi
 
 *This part of the garden is still growing.*
 
+### Organizations
+
+#### [[resources/Palestine Institute for Biodiversity and Sustainability | Palestine Institute for Biodiversity and Sustainability · Bethlehem University · Palestine · Research institute]]
+
 ---
 [[index|← Return to the garden]]
