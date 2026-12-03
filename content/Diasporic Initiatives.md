@@ -13,9 +13,9 @@ Resources explore diasporic gardening, the movement of seeds and plants, agricul
 
 
 ## Resources
-
+<!-- AUTO-RESOURCES-START -->
 *This part of the garden is still growing.*
-
+<!-- AUTO-RESOURCES-END -->
 ---
 
 [[index|← Return to the garden]]
