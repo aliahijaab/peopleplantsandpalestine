@@ -23,7 +23,7 @@ səl̓ilw̓ətaʔɬ (Tsleil-Waututh) peoples and only exists because of the lear
 - [[Seed Stewardship]]
 - [[Cultural Heritage and Memory]]
 - [[Land and Place]]
-- [[Community Initiatives]]
+- [[Botanical Collections and Archives]]
 - [[About This Garden]]
 
 ---
