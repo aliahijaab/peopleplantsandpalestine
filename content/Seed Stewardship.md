@@ -1,9 +1,5 @@
 ---
 title: Seed Stewardship
-tags:
-  - seeds
-  - seed-libraries
-  - seed-saving
 ---
 
 *How are seeds maintained, cultivated, exchanged and preserved?*
