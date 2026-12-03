@@ -12,7 +12,7 @@ tags:
 ---
 ![Specimen from the Dodge Fern Collection](../images/post.png)
 
-<small><em>*Image credit*: AUB, Herbariums*</em></small>
+<small><em>*Image credit*: AUB, Herbarium </em></small>
 
 **Holding institution:** American University of Beirut (AUB),
 Natural History Museum
