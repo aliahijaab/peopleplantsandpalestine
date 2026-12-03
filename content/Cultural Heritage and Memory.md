@@ -15,12 +15,12 @@ This part of the garden explores the role of plants and ecological practices in 
 Resources bring archival and cultural heritage perspectives into conversation with ethnobotany and ethnoecology, exploring living collections, intangible cultural heritage, sensory memory, and relationships between cultural and biological preservation.
 
 ## Resources
-
+<!-- AUTO-RESOURCES-START -->
 *This part of the garden is still growing.*
 
 ### Organizations
 
 #### [[resources/Palestine Institute for Biodiversity and Sustainability | Palestine Institute for Biodiversity and Sustainability · Bethlehem University · Palestine · Research institute]]
-
+<!-- AUTO-RESOURCES-END -->
 ---
 [[index|← Return to the garden]]
