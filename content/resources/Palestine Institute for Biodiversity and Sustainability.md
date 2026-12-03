@@ -23,6 +23,7 @@ summary: >
 
 themeAnnotations:
   Land and Place
+  
 ---
 ![Photo of PMNH](../images/palnature.png)
 
