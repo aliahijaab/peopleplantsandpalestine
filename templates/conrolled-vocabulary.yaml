@@ -1,1 +1,224 @@
+# People, Plants, and Palestine
+# Controlled vocabulary
+# Version 1.0
 
+groups:
+
+  Knowledge and Knowledge Transmission:
+    - ethnoecology
+    - ethnobotany
+    - ethnobiology
+    - traditional-knowledge
+    - indigenous-knowledge
+    - ecological-knowledge
+    - place-based-knowledge
+    - embodied-knowledge
+    - knowledge-transmission
+    - intergenerational-knowledge
+    - vernacular-classification
+    - community-knowledge
+    - knowledge-production
+    - research-ethics
+    - community-based-research
+    - environmental-education
+
+  Agriculture and Food Systems:
+    - agriculture
+    - traditional-agriculture
+    - agroecology
+    - permaculture
+    - gardening
+    - community-gardens
+    - seed-saving
+    - seed-exchange
+    - seed-sovereignty
+    - seed-banks
+    - seed-libraries
+    - landraces
+    - food-sovereignty
+    - food-security
+    - rainfed-agriculture
+    - water-management
+    - rural-livelihoods
+    - foraging
+
+  Plants and Ecology:
+    - biodiversity
+    - agrobiodiversity
+    - conservation
+    - ecological-restoration
+    - wild-plants
+    - native-plants
+    - cultivated-plants
+    - medicinal-plants
+    - edible-plants
+    - economic-botany
+    - ethnomedicine
+    - herbal-medicine
+    - plant-taxonomy
+    - flora
+    - plant-genetic-resources
+
+  Cultural Heritage and Memory:
+    - cultural-heritage
+    - intangible-cultural-heritage
+    - cultural-memory
+    - family-histories
+    - storytelling
+    - foodways
+    - culinary-traditions
+    - sensory-memory
+    - material-culture
+    - cultural-identity
+    - cultural-preservation
+    - living-heritage
+    - living-archives
+    - cultural-landscapes
+
+  Diaspora and Displacement:
+    - diaspora
+    - palestinian-diaspora
+    - displacement
+    - migration
+    - exile
+    - refugees
+    - transnational-networks
+    - plant-mobility
+    - ecological-adaptation
+    - belonging
+    - homeland
+
+  Land and Political Ecology:
+    - land
+    - place
+    - land-access
+    - land-tenure
+    - dispossession
+    - colonialism
+    - settler-colonialism
+    - decolonization
+    - occupation
+    - political-ecology
+    - environmental-justice
+    - environmental-governance
+    - ecological-resistance
+    - land-stewardship
+    - climate-change
+
+  Collections and Information Practices:
+    - botanical-collections
+    - herbarium
+    - botanical-gardens
+    - living-collections
+    - plant-specimens
+    - botanical-history
+    - botanical-illustration
+    - archives
+    - museums
+    - libraries
+    - digital-collections
+    - colonial-collecting
+    - provenance
+    - stewardship
+    - preservation
+    - documentation
+    - classification
+    - knowledge-organization
+    - information-access
+    - repatriation
+    - cultural-protocols
+    - in-situ-conservation
+    - ex-situ-conservation
+
+  Plant Names:
+    - sumac
+    - olive
+    - zaatar
+    - akkoub
+    - khubeizeh
+    - fig
+    - grape
+    - wheat
+    - barley
+    - lentil
+    - chickpea
+    - carob
+    - pomegranate
+    - almond
+    - sage
+    - mint
+    - purslane
+    - caper
+    - date-palm
+    - mulberry
+    - citrus
+
+  Geographic Coverage:
+    - palestine
+    - historic-palestine
+    - west-bank
+    - gaza
+    - jerusalem
+    - galilee
+    - naqab
+    - levant
+    - eastern-mediterranean
+    - arab-world
+    - lebanon
+    - syria
+    - jordan
+    - north-america
+    - turtle-island
+    - europe
+    - united-kingdom
+
+  Resource Types:
+    - publication
+    - book
+    - book-chapter
+    - journal-article
+    - report
+    - thesis
+    - research-guide
+    - initiative
+    - research-institute
+    - community-organization
+    - collection
+    - database
+    - multimedia
+    - cultural-resource
+    - short-film
+    - documentary
+    - oral-history
+    - artwork
+    - exhibition
+    - zine
+
+# Preferred display labels.
+# Terms not listed here will be formatted automatically.
+
+labels:
+  palestine: "Palestine"
+  historic-palestine: "Historic Palestine"
+  palestinian-diaspora: "Palestinian diaspora"
+  west-bank: "West Bank"
+  gaza: "Gaza"
+  jerusalem: "Jerusalem"
+  galilee: "Galilee"
+  naqab: "Naqab"
+  levant: "Levant"
+  eastern-mediterranean: "Eastern Mediterranean"
+  arab-world: "Arab world"
+  lebanon: "Lebanon"
+  syria: "Syria"
+  jordan: "Jordan"
+  north-america: "North America"
+  turtle-island: "Turtle Island"
+  europe: "Europe"
+  united-kingdom: "United Kingdom"
+  indigenous-knowledge: "Indigenous knowledge"
+  zaatar: "Za'atar"
+  akkoub: "Akkoub"
+  khubeizeh: "Khubeizeh"
+  in-situ-conservation: "In situ conservation"
+  ex-situ-conservation: "Ex situ conservation"
