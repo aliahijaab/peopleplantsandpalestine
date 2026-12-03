@@ -16,5 +16,10 @@ Resources examine Palestinian cultural landscapes, place-based knowledge, land t
 
 *This part of the garden is still growing.*
 
+### Publications
+#### [[resources/Food, Farming, and Freedom|'Food, farming, and Freedom' Rami Zurayk · 2011]]: Book
+
+
+
 ---
 [[index|← Return to the garden]]
