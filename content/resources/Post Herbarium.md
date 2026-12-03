@@ -1,6 +1,7 @@
 
 ---
-title: Post Herbarium
+title: "Post Herbarium"
+resourceType: collection
 tags:
   - collection
   - herbarium
@@ -8,7 +9,21 @@ tags:
   - botanical-history
   - plant-specimens
   - economic-botany
+  - plant-taxonomy
+  - flora
+  - palestine
   - levant
+  - lebanon
+  - eastern-mediterranean
+
+summary: >
+  A historical herbarium held by the American
+  University of Beirut, documenting the flora
+  of Palestine and the wider Eastern Mediterranean
+  through preserved botanical specimens.
+
+themeAnnotations:
+  Botanical Collections and Archives
 ---
 ![Specimen from the Dodge Fern Collection](../images/post.png)
 
