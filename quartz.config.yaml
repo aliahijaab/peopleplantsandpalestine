@@ -4,3 +4,7 @@ extends: default
 configuration:
   pageTitle: People, Plants, and Palestine
   baseUrl: aliahijaab.github.io/peopleplantsandpalestine
+
+  plugins:
+  - source: github:quartz-community/content-meta
+    enabled: false
