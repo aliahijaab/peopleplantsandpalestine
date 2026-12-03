@@ -5,9 +5,16 @@ configuration:
   pageTitle: People, Plants, and Palestine
   baseUrl: aliahijaab.github.io/peopleplantsandpalestine
 
-  plugins:
+plugins:
   - source: github:quartz-community/content-meta
+    enabled: true
+    options:
+      showReadingTime: false
+      showComma: false
+      
+  - source: github:quartz-community/created-modified-date
     enabled: false
+    
   - source: github:quartz-community/graph
     enabled: true
     options:
