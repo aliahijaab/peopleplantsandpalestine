@@ -277,3 +277,328 @@ body,
 body * {
   font-weight: 400 !important;
 }
+
+/* =========================================
+   12. LIGHT MODE COLOUR PALETTE
+   ========================================= */
+
+:root:not([saved-theme="dark"]) {
+
+  /* Main colours */
+
+  --garden-background: #F7EDCF;
+  --garden-sidebar: #FFD7F6;
+  --garden-heading: #4B5D0E;
+  --garden-text: #A24936;
+  --garden-link: #4B5D0E;
+
+  /* Interactive colours */
+
+  --garden-border: #A69E80;
+  --garden-hover-bg: #FFD7F6;
+  --garden-hover-text: #4B5D0E;
+  --garden-tag-bg: #FFD7F6;
+  --garden-tag-text: #4B5D0E;
+  --garden-selection-bg: #4B5D0E;
+  --garden-selection-text: #F7EDCF;
+
+  color-scheme: light;
+}
+
+
+/* =========================================
+   13. DARK MODE COLOUR PALETTE
+   ========================================= */
+
+:root[saved-theme="dark"] {
+
+  /* Main colours */
+
+  --garden-background: #2E3A06;
+  --garden-sidebar: #4C180D;
+  --garden-heading: #FFEBFA;
+  --garden-text: #F7EDCF;
+  --garden-link: #FFEBFA;
+
+  /* Interactive colours */
+
+  --garden-border: #9CA67C;
+  --garden-hover-bg: #FFEBFA;
+  --garden-hover-text: #4C180D;
+  --garden-tag-bg: #4C180D;
+  --garden-tag-text: #FFEBFA;
+  --garden-selection-bg: #FFEBFA;
+  --garden-selection-text: #4C180D;
+
+  color-scheme: dark;
+}
+
+
+/* =========================================
+   14. QUARTZ COLOUR VARIABLES
+   ========================================= */
+
+:root:not([saved-theme="dark"]),
+:root[saved-theme="dark"] {
+  --light: var(--garden-background);
+  --lightgray: var(--garden-border);
+  --gray: var(--garden-text);
+  --darkgray: var(--garden-text);
+  --dark: var(--garden-heading);
+  --secondary: var(--garden-link);
+  --tertiary: var(--garden-text);
+  --highlight: transparent;
+  --textHighlight: var(--garden-hover-bg);
+}
+
+
+/* =========================================
+   15. BACKGROUND COLOURS
+   ========================================= */
+
+/* Main website background */
+
+body {
+  background-color: var(--garden-background);
+}
+
+/* Left sidebar */
+
+.sidebar.left {
+  background-color: var(--garden-sidebar);
+  border-radius: 0;
+  padding: 1.5rem 1rem;
+  box-sizing: border-box;
+}
+
+/* Central content and right sidebar */
+
+.center,
+.sidebar.right {
+  background-color: var(--garden-background);
+}
+
+
+/* =========================================
+   16. HEADINGS AND TITLES
+   ========================================= */
+
+h1, h2, h3, h4, h5, h6,
+.page-title,
+.page-title a,
+.article-title,
+.explorer button,
+.graph h3,
+.backlinks h3 {
+  color: var(--garden-heading);
+}
+
+
+/* =========================================
+   17. BODY TEXT AND RESOURCE METADATA
+   ========================================= */
+
+body,
+article,
+article p,
+article li,
+article blockquote,
+article td,
+article th,
+article strong,
+article b,
+article em,
+article i,
+article small,
+article figcaption,
+article dl,
+article dt,
+article dd {
+  color: var(--garden-text);
+}
+
+/* Ensure nested metadata inherits body colour */
+
+article p span,
+article p strong,
+article p em,
+article p small {
+  color: inherit;
+}
+
+
+/* =========================================
+   18. HYPERLINK COLOURS
+   ========================================= */
+
+/* Main content links and backlinks */
+
+article a,
+article a.internal,
+article a.external,
+.backlinks a,
+.breadcrumb-container a {
+  color: var(--garden-link);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+/* Text nested inside hyperlinks */
+
+article a span,
+article a strong,
+article a em {
+  color: inherit;
+}
+
+/* Remove default internal link backgrounds */
+
+article a.internal {
+  background-color: transparent;
+}
+
+/* Hyperlink hover */
+
+article a:hover,
+article a.internal:hover,
+article a.external:hover,
+.backlinks a:hover,
+.breadcrumb-container a:hover {
+  color: var(--garden-hover-text);
+  background-color: var(--garden-hover-bg);
+}
+
+/* Website title link */
+
+.page-title a {
+  color: var(--garden-heading);
+  text-decoration: none;
+}
+
+
+/* =========================================
+   19. EXPLORER NAVIGATION
+   ========================================= */
+
+.explorer,
+.explorer a,
+.explorer .folder-title {
+  color: var(--garden-text);
+}
+
+/* Navigation hover */
+
+.explorer a:hover {
+  color: var(--garden-heading);
+  text-decoration: underline;
+}
+
+/* Active navigation item */
+
+.explorer a.active {
+  color: var(--garden-heading);
+  text-decoration: underline;
+}
+
+
+/* =========================================
+   20. SEARCH
+   ========================================= */
+
+.search-button {
+  background-color: transparent;
+  color: var(--garden-heading);
+  border: 1px solid var(--garden-heading);
+}
+
+.search-button p,
+.search-button svg {
+  color: var(--garden-heading);
+}
+
+.search-container input {
+  background-color: var(--garden-background);
+  color: var(--garden-text);
+  border-color: var(--garden-border);
+}
+
+.search-container input::placeholder {
+  color: var(--garden-text);
+  opacity: 1;
+}
+
+
+/* =========================================
+   21. GRAPH VIEW
+   ========================================= */
+
+.graph-container,
+.global-graph-container {
+  background-color: var(--garden-background);
+  border-color: var(--garden-border);
+}
+
+.graph h3 {
+  color: var(--garden-heading);
+}
+
+
+/* =========================================
+   22. TAG COLOURS
+   ========================================= */
+
+a.tag-link,
+article a.tag-link {
+  background-color: var(--garden-tag-bg);
+  color: var(--garden-tag-text);
+  border-radius: 2px;
+  text-decoration: none;
+}
+
+a.tag-link:hover,
+article a.tag-link:hover {
+  background-color: var(--garden-hover-bg);
+  color: var(--garden-hover-text);
+  text-decoration: underline;
+}
+
+
+/* =========================================
+   23. BORDERS AND DIVIDERS
+   ========================================= */
+
+hr {
+  border-color: var(--garden-border);
+}
+
+article blockquote {
+  border-left-color: var(--garden-heading);
+}
+
+article table th,
+article table td {
+  border-color: var(--garden-border);
+}
+
+
+/* =========================================
+   24. KEYBOARD ACCESSIBILITY
+   ========================================= */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--garden-heading);
+  outline-offset: 3px;
+}
+
+
+/* =========================================
+   25. TEXT SELECTION
+   ========================================= */
+
+::selection {
+  background-color: var(--garden-selection-bg);
+  color: var(--garden-selection-text);
+}
