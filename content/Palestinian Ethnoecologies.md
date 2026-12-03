@@ -14,6 +14,15 @@ Resources encompass ethnobotanical research, agricultural practices, foodways, h
 
 *This part of the garden is still growing.*
 
+### Art and Cultural works
+
+### [[resources/We Would Be Freer]]
+
+Rana Nazzal Hamadeh · 2023 · Short film
+
+An exploration of human relationships with sumac
+across Palestine and Turtle Island.
+
 ---
 
 [[index|← Return to the garden]]
