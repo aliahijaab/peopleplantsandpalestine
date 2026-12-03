@@ -14,8 +14,8 @@ This part of the garden explores the information practices through which ecologi
 Resources examine oral traditions, embodied knowledge, vernacular classification, and intergenerational learning. They also consider how community-based knowledge systems exist alongside, within, and in resistance to colonial systems of knowledge production.
 
 ## Resources
-
+<!-- AUTO-RESOURCES-START -->
 *This part of the garden is still growing.*
-
+<!-- AUTO-RESOURCES-END -->
 ---
 [[index|← Return to the garden]]
