@@ -1,7 +1,6 @@
 ---
 title: "we would be freer"
 resourceType: multimedia
-image: "images/rana.png"
 tags:
   - multimedia
   - short-film
