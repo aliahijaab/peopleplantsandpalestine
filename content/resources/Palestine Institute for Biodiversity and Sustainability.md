@@ -1,7 +1,6 @@
 ---
 title: "Palestine Institute for Biodiversity and Sustainability"
 resourceType: initiative
-image: "images/palnature.png"
 tags:
   - initiative
   - research-institute
