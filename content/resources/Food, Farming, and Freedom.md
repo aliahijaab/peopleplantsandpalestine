@@ -1,8 +1,6 @@
 ---
 title: "Food, Farming, and Freedom: Sowing the Arab Spring"
 resourceType: publication
-image: ""
-
 tags:
   - publication
   - book
