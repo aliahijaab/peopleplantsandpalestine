@@ -1,7 +1,18 @@
 ---
-title: Name of initiative
+title: ""
+resourceType: initiative
+image: ""
 tags:
-  - community-initiative
+  - initiative
+summary: ""
+themeAnnotations:
+  Palestinian Ethnoecologies: ""
+  Diasporic Initiatives: ""
+  Traditional Knowledge: ""
+  Seed Stewardship: ""
+  Cultural Heritage and Memory: ""
+  Land and Place: ""
+  Botanical Collections and Archives: ""
 ---
 
 **Alternative name:**
