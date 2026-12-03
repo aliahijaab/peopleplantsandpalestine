@@ -1,0 +1,37 @@
+/* =========================================
+   EXPLORER NAVIGATION
+   ========================================= */
+
+/* Hide resource and image folders */
+.explorer li:has(> [data-folderpath="resources"]),
+.explorer li:has(> [data-folderpath="images"]),
+.explorer li:has(> a[data-for="resources/index"]),
+.explorer li:has(> a[data-for="images/index"]) {
+  display: none !important;
+}
+
+/* Allow custom navigation ordering */
+.explorer .explorer-content > ul {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Move About This Garden below thematic pages */
+.explorer li:has(> a[data-for="about-this-garden" i]) {
+  order: 98;
+}
+
+/* Move Browse by Subject to the bottom */
+.explorer li:has(> a[data-for="browse-by-subject" i]) {
+  order: 99;
+}
+
+
+/* =========================================
+   PAGE METADATA
+   ========================================= */
+
+/* Hide publication date and reading time */
+.content-meta {
+  display: none !important;
+}
