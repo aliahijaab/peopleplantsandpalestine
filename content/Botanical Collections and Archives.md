@@ -1,10 +1,5 @@
 ---
 title: Botanical Collections and Archives
-tags:
-  - herbaria
-  - archives
-  - botanical-collections
-  - repositories
 ---
 
 *Where and how are Palestinian plants and associated ecological knowledge collected, documented, preserved and made accessible?*
