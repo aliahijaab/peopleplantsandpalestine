@@ -32,7 +32,7 @@ END = "<!-- AUTO-RESOURCES-END -->"
 
 def read_metadata(path):
     """Extract YAML frontmatter from a Markdown file."""
-    text = path.read_text(encoding="utf-8")
+    text = path.read_text(encoding="utf-8-sig").lstrip()
     match = re.match(
         r"\A---\s*\n(.*?)\n---\s*(?:\n|$)",
         text,
