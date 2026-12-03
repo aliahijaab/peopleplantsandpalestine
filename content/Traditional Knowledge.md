@@ -1,10 +1,5 @@
 ---
 title: Traditional Knowledge
-tags:
-  - knowledge-transmission
-  - information-practices
-  - oral-history
-  - decolonial-knowledge
 ---
 
 *How is ecological knowledge developed, practiced and transmitted through community-based knowledge systems, and how do these systems negotiate colonial information practices?*
