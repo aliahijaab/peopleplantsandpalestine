@@ -1,8 +1,18 @@
 ---
-title: Title of work
+title: ""
+resourceType: multimedia
+image: ""
 tags:
-  - cultural-resource
-  - resource-type
+  - multimedia
+summary: ""
+themeAnnotations:
+  Palestinian Ethnoecologies: ""
+  Diasporic Initiatives: ""
+  Traditional Knowledge: ""
+  Seed Stewardship: ""
+  Cultural Heritage and Memory: ""
+  Land and Place: ""
+  Botanical Collections and Archives: ""
 ---
 
 **Alternative title:**
