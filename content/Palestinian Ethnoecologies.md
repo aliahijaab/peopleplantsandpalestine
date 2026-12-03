@@ -20,8 +20,7 @@ Resources encompass ethnobotanical research, agricultural practices, foodways, h
 
 Rana Nazzal Hamadeh · 2023 · Short film
 
-An exploration of human relationships with sumac
-across Palestine and Turtle Island.
+
 
 ---
 
