@@ -1,8 +1,6 @@
 
 ---
 title: People, Plants, and Palestine
-tags:
-  - ethnoecology
 ---
 
 # Welcome to the garden ❧
