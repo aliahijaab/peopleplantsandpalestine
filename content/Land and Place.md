@@ -1,9 +1,5 @@
 ---
 title: Land and Place
-tags:
-  - land
-  - place
-  - political-ecology
 ---
 
 *How are ecological relationships shaped by place, belonging and access to land?*
