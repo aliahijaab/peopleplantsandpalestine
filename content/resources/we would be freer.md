@@ -7,7 +7,7 @@ tags:
   - land
   - indigenous-knowledge
 ---
-![Still from 'we would be freer'](../images/food-farming-freedom.jpg)
+![Still from 'we would be freer'](../images/rana.png)
 
 <small><em>*Image credit: (https://www.rananazzal.com/we-would-be-freer)*</em></small>
 
