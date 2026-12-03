@@ -602,3 +602,20 @@ input:focus-visible {
   background-color: var(--garden-selection-bg);
   color: var(--garden-selection-text);
 }
+/* =========================================
+   26. SIDEBAR IMAGE OVERLAY
+   ========================================= */
+
+:root:not([saved-theme="dark"]) .sidebar.left {
+
+  background-image:
+    linear-gradient(
+      rgba(255, 215, 246, 0.85),
+      rgba(255, 215, 246, 0.85)
+    ),
+    url("/peopleplantsandpalestine/images/cactus.png");
+
+  background-size: auto, 220px;
+  background-repeat: no-repeat, repeat;
+  background-position: center, top center;
+}
