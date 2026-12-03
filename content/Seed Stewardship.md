@@ -14,9 +14,9 @@ Resources examine seed saving, cultivation, seed exchange, agricultural biodiver
 
 
 ## Resources
-
+<!-- AUTO-RESOURCES-START -->
 *This part of the garden is still growing.*
-
+<!-- AUTO-RESOURCES-END -->
 ---
 
 [[index|← Return to the garden]]
