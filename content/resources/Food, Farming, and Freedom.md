@@ -11,7 +11,7 @@ tags:
 ---
 ![Cover of Food, Farming, and Freedom](../images/zurayk.png)
 
-*Image credit: Just World Books.*
+<small><em>Image credit: Just World Books.</em></small>
 
 **Author:** Rami Zurayk
 
