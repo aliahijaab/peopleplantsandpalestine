@@ -1,32 +1,26 @@
 ---
-title: Browse by Subject
+title: "Browse by Subject"
 ---
 
 Explore the garden through its subject vocabulary.
+Resources may be associated with multiple subjects,
+allowing you to discover connections across thematic
+pages and different types of resources.
 
-## Ecological practices
+The subject vocabulary is maintained as part of the
+garden's editorial practices and will continue to
+develop as the collection grows. Only subjects
+currently represented in the collection are listed
+below.
 
-- [[tags/agriculture|Agriculture]]
-- [[tags/conservation|Conservation]]
+<!-- AUTO-SUBJECTS-START -->
 
-## Land and politics
+*The subject index is still growing.*
 
-- [[tags/food-sovereignty|Food sovereignty]]
-- [[tags/political-ecology|Political ecology]]
-
-## Plants and biodiversity
-
-- [[tags/sumac|Sumac]]
-- [[tags/wild-plants|Wild plants]]
-- [[tags/biodiversity|Biodiversity]]
-
-## Resource types
-
-- [[tags/publication|Publications]]
-- [[tags/initiative|Organizations and initiatives]]
-- [[tags/collection|Collections and repositories]]
-- [[tags/short-film|Short films]]
+<!-- AUTO-SUBJECTS-END -->
 
 ---
+
+[[About This Garden|Learn more about how the garden is organized]]
 
 [[index|← Return to the garden]]
