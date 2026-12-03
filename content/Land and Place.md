@@ -13,12 +13,12 @@ This part of the garden explores the relationship between ecological knowledge a
 Resources examine Palestinian cultural landscapes, place-based knowledge, land tenure, displacement, and environmental governance, with attention to the political conditions that shape access to land and the ability to maintain ecological practices.
 
 ## Resources
-
+<!-- AUTO-RESOURCES-START -->
 *This part of the garden is still growing.*
 
 ### Publications
 #### [[resources/Food, Farming, and Freedom|'Food, farming, and Freedom' Rami Zurayk · 2011]]: Book
-
+<!-- AUTO-RESOURCES-END -->
 
 
 ---
