@@ -23,7 +23,12 @@ summary: >
   through preserved botanical specimens.
 
 themeAnnotations:
-  Botanical Collections and Archives
+  Botanical Collections and Archives: >
+    A significant regional repository of preserved
+    plant specimens, including historical collections
+    relevant to Palestinian flora and the study of
+    botanical collecting in the Eastern Mediterranean.
+  
 ---
 ![Specimen from the Dodge Fern Collection](../images/post.png)
 
