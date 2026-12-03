@@ -13,12 +13,12 @@ This part of the garden explores the collections and institutions through which 
 
 Alongside providing pathways to these collections, this page considers the historical and political circumstances under which botanical materials and knowledge have been collected, described, and preserved. Particular attention is given to provenance, colonial collecting practices, and questions of ownership, representation, and access.
 
-## Herbaria and botanical collections
-
+## Resources
+<!-- AUTO-RESOURCES-START -->
 *This part of the garden is still growing.*
 
 ### [[resources/Post Herbarium|Post Herbarium · American University of Beirut · Lebanon ·]]
-
+<!-- AUTO-RESOURCES-END -->
 
 ---
 
