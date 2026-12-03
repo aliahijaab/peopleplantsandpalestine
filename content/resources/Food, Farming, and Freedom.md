@@ -1,13 +1,26 @@
 ---
 title: "Food, Farming, and Freedom: Sowing the Arab Spring"
+resourceType: publication
+image: ""
+
 tags:
   - publication
   - book
+  - agriculture
   - food-sovereignty
   - political-ecology
-  - agriculture
   - rural-livelihoods
   - land
+  - arab-world
+  - levant
+
+summary: >
+  A book by Rami Zurayk examining the relationships
+  between agriculture, food systems, rural livelihoods
+  and political change in the Arab world.
+
+themeAnnotations:
+  Land and Place
 ---
 ![Cover of Food, Farming, and Freedom](../images/zurayk.png)
 
