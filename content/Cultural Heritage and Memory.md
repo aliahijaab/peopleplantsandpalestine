@@ -1,11 +1,5 @@
 ---
 title: Cultural Heritage and Memory
-tags:
-  - cultural-heritage
-  - memory
-  - archives
-  - museums
-  - collections
 ---
 
 *How do plants and ecological practices carry cultural histories and memories?*
