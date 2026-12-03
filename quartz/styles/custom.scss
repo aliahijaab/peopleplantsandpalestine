@@ -46,3 +46,129 @@
 .toc {
   display: none !important;
 }
+/* =========================================
+   CUSTOM TYPEFACES
+   ========================================= */
+
+@font-face {
+  font-family: "Mazius Display";
+  src: url("/peopleplantsandpalestine/static/fonts/MaziusDisplay-Regular.woff2")
+       format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Mazius Display";
+  src: url("/peopleplantsandpalestine/static/fonts/MaziusDisplay-Bold.woff2")
+       format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Mazius Display";
+  src: url("/peopleplantsandpalestine/static/fonts/MaziusDisplay-ExtraItalic.woff2")
+       format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Mazius Display";
+  src: url("/peopleplantsandpalestine/static/fonts/MaziusDisplay-ExtraItalicBold.woff2")
+       format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Necto Mono";
+  src: url("/peopleplantsandpalestine/static/fonts/NectoMono-Regular.woff2")
+       format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* =========================================
+   GLOBAL TYPOGRAPHY
+   ========================================= */
+
+:root {
+  --headerFont: "Necto Mono", monospace;
+  --bodyFont: "Necto Mono", monospace;
+  --codeFont: "Necto Mono", monospace;
+  --displayFont: "Mazius Display", Georgia, serif;
+}
+
+/* Body text */
+
+body {
+  font-family: var(--bodyFont);
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+/* Website title */
+
+.page-title,
+.page-title a {
+  font-family: var(--displayFont);
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+/* Page titles */
+
+h1,
+h1.article-title {
+  font-family: var(--displayFont);
+  font-size: 2.5rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+/* Section headings */
+
+h2, h3, h4, h5, h6 {
+  font-family: var(--bodyFont);
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+h2 {
+  font-size: 1.4rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+}
+
+h4 {
+  font-size: 1.1rem;
+}
+
+h5, h6 {
+  font-size: 1rem;
+}
+
+/* Explorer navigation */
+
+.explorer {
+  font-family: var(--bodyFont);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+/* Tags */
+
+.tags {
+  font-family: var(--bodyFont);
+  font-size: 0.8rem;
+}
