@@ -1,8 +1,5 @@
 ---
 title: Diasporic Initiatives
-tags:
-  - diaspora
-  - migration
 ---
 
 *How are ecological relationships sustained and transformed outside of Palestine?*
