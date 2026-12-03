@@ -9,6 +9,9 @@ tags:
   - rural-livelihoods
   - land
 ---
+![Cover of Food, Farming, and Freedom](../images/zurayk.png)
+
+*Image credit: Just World Books.*
 
 **Author:** Rami Zurayk
 
