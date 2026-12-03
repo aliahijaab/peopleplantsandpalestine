@@ -8,3 +8,14 @@ configuration:
   plugins:
   - source: github:quartz-community/content-meta
     enabled: false
+  - source: github:quartz-community/graph
+    enabled: true
+    options:
+      localGraph:
+        showTags: false
+      globalGraph:
+        showTags: true
+        fontSize: 0.9
+        focusOnHover: false
+  
+  
