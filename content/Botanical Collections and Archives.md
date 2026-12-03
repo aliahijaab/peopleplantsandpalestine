@@ -17,7 +17,7 @@ Alongside providing pathways to these collections, this page considers the histo
 <!-- AUTO-RESOURCES-START -->
 *This part of the garden is still growing.*
 
-### [[resources/Post Herbarium|Post Herbarium · American University of Beirut · Lebanon ·]]
+### [[resources/Post Herbarium|Post Herbarium · American University of Beirut · Lebanon ]]
 <!-- AUTO-RESOURCES-END -->
 
 ---
