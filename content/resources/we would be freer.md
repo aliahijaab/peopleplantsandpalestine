@@ -2,7 +2,6 @@
 title: "we would be freer"
 resourceType: multimedia
 image: "images/rana.png"
-
 tags:
   - multimedia
   - short-film
@@ -11,18 +10,15 @@ tags:
   - knowledge-transmission
   - land
   - indigenous-knowledge
-
 summary: >
   A short film by Rana Nazzal Hamadeh exploring
   relationships to land and ecological knowledge
-  through the sumac plant.
-
+  through the sumac plant
 themeAnnotations:
   Palestinian Ethnoecologies: >
     Explores relationships between people and wild
     plants through the medicinal, culinary and
     material uses of sumac.
-    
 ---
 <img src="../images/rana.png" width="500" alt="Film still from we would be freer">
 
