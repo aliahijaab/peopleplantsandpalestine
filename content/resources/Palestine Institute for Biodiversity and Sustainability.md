@@ -10,6 +10,7 @@ tags:
   - cultural-heritage
 ---
 ![Photo of PMNH](../images/palnature.png)
+
 <small><em>Image credit: PIBS</em></small>
 
 **Name:** Palestine Institute for Biodiversity and
