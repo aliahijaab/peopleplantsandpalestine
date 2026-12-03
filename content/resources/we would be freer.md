@@ -7,7 +7,7 @@ tags:
   - land
   - indigenous-knowledge
 ---
-![[../images/rana.png|250]]
+<img src="../images/rana.png" width="250" alt="Film still from we would be freer">
 
 <small><em>*Image credit: (https://www.rananazzal.com/we-would-be-freer)*</em></small>
 
