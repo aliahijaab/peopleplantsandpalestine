@@ -8,7 +8,6 @@ tags:
   - conservation
   - environmental-education
   - cultural-heritage
-  - palestine
 ---
 
 **Name:** Palestine Institute for Biodiversity and
