@@ -1,8 +1,7 @@
-
 ---
 title: "Palestine Institute for Biodiversity and Sustainability"
 resourceType: initiative
-
+image: "images/palnature.png"
 tags:
   - initiative
   - research-institute
@@ -13,21 +12,11 @@ tags:
   - botanical-collections
   - palestine
   - west-bank
-
-summary: >
-  A research and conservation institute based at
-  Bethlehem University that supports the study,
-  documentation and preservation of Palestinian
-  biodiversity and cultural heritage through
-  research, collections and environmental education.
-
+summary: "A research and conservation institute based at Bethlehem University that supports the study, documentation and preservation of Palestinian biodiversity and cultural heritage through research, collections and environmental education."
 themeAnnotations:
-  Land and Place: >
-    Provides locally situated research into Palestinian
-    ecological environments, biodiversity and
-    environmental conservation.
-  
+  Land and Place: "Provides locally situated research into Palestinian ecological environments, biodiversity and environmental conservation."
 ---
+
 ![Photo of PMNH](../images/palnature.png)
 
 <small><em>Image credit: PIBS</em></small>
