@@ -16,7 +16,7 @@ Resources encompass ethnobotanical research, agricultural practices, foodways, h
 
 ### Art and Cultural works
 
-#### [[resources/we would be freer|we would be freer]]: Rana Nazzal Hamadeh · 2023 · Short film
+#### [[resources/we would be freer|'we would be freer' by Rana Nazzal Hamadeh (2023)]]: Short film
 
 
 
