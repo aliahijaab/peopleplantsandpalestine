@@ -11,6 +11,7 @@ This part of the garden explores Palestinian relationships with plants, landscap
 Resources encompass ethnobotanical research, agricultural practices, foodways, herbal medicine, and local understandings of ecological systems.
 
 ## Resources
+<!-- AUTO-RESOURCES-START -->
 
 *This part of the garden is still growing.*
 
@@ -18,8 +19,7 @@ Resources encompass ethnobotanical research, agricultural practices, foodways, h
 
 #### [[resources/we would be freer|'we would be freer' by Rana Nazzal Hamadeh (2023)]]: Short film
 
-
-
+<!-- AUTO-RESOURCES-END -->
 
 
 ---
