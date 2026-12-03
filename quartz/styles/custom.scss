@@ -2,28 +2,31 @@
    EXPLORER NAVIGATION
    ========================================= */
 
-/* Hide resource and image folders */
-.explorer li:has(> [data-folderpath="resources"]),
-.explorer li:has(> [data-folderpath="images"]),
-.explorer li:has(> a[data-for="resources/index"]),
-.explorer li:has(> a[data-for="images/index"]) {
+/* Hide resources and images folders */
+.explorer li.nav-folder:has(> .folder-container[data-path="resources"]),
+.explorer li.nav-folder:has(> .folder-container[data-path="images"]) {
   display: none !important;
 }
 
-/* Allow custom navigation ordering */
-.explorer .explorer-content > ul {
+/* Enable custom navigation ordering */
+.explorer .explorer-content > ul.explorer-ul {
   display: flex;
   flex-direction: column;
 }
 
 /* Move About This Garden below thematic pages */
-.explorer li:has(> a[data-for="about-this-garden" i]) {
+.explorer li.nav-file:has(> a[data-path="About this garden.md"]) {
   order: 98;
 }
 
 /* Move Browse by Subject to the bottom */
-.explorer li:has(> a[data-for="browse-by-subject" i]) {
+.explorer li.nav-file:has(> a[data-path="Browse by Subject.md"]) {
   order: 99;
+}
+
+/* Keep the overflow indicator at the end */
+.explorer li.overflow-end {
+  order: 100;
 }
 
 
@@ -31,7 +34,7 @@
    PAGE METADATA
    ========================================= */
 
-/* Hide publication date and reading time */
+/* Hide date and reading time */
 .content-meta {
   display: none !important;
 }
