@@ -1,8 +1,18 @@
 ---
-title: Title of publication
+title: ""
+resourceType: publication
+image: ""
 tags:
   - publication
-  - resource-type
+summary: ""
+themeAnnotations:
+  Palestinian Ethnoecologies: ""
+  Diasporic Initiatives: ""
+  Traditional Knowledge: ""
+  Seed Stewardship: ""
+  Cultural Heritage and Memory: ""
+  Land and Place: ""
+  Botanical Collections and Archives: ""
 ---
 
 **Alternative title:**
