@@ -46,9 +46,7 @@ Through storytelling and knowledge sharing, this short film explores the relatio
 The film follows a cyclical structure inspired by the changing colours of sumac flowers, reflecting on sustainability, wild plants, and relationships to land.
 
 ## Connections
-The film contributes to understandings of [[Palestinian Ethnoecologies]] through its exploration of human relationships with wild plants. Its use of storytelling as a means of sharing [[Traditional Knowledge]] also invites consideration of how ecological practices sustain [[Cultural Heritage and Memory]].
-
-The film's comparative approach offers a perspective on [[Land and Place]], particularly the relationships between native plants, colonized peoples, and their ecological environments.
+The film contributes to understandings of [[Palestinian Ethnoecologies]] through its exploration of human relationships with wild plants. The film's comparative approach offers a perspective on [[Land and Place]], particularly the relationships between native plants, colonized peoples, and their ecological environments.
 
 ## Suggested citation
 
