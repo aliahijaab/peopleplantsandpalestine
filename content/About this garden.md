@@ -8,7 +8,7 @@ People, Plants, and Palestine is an independent, open-access research guide expl
 
 ## Why a digital garden?
 
-This website adopts the digital garden as a model for organizing and communicating interdisciplinary knowledge. Rather than arranging resources exclusively within a hierarchical classification system, the garden connects resources through contextual relationships.
+This website adopts the digital garden as a model for organizing and communicating interdisciplinary knowledge. Rather than arranging resources exclusively within a hierarchical structure the garden connects resources through contextual relationships.
 
 Visitors are encouraged to follow their own research pathways, moving between concepts, practices, scholarly literature, and community initiatives.
 
@@ -19,8 +19,6 @@ The garden is conceived as an evolving collection rather than a completed public
 Resources are selected for their contribution to understanding Palestinian ecological relationships, or for the theoretical and methodological perspectives they offer.
 
 The collection values community-generated and practitioner-generated knowledge alongside scholarly literature. Resources are not excluded solely on the basis of language, publication format, academic credentials, or peer-review status.
-
-Attention is given to provenance, attribution, accessibility, and the ethical implications of sharing cultural knowledge.
 
 ## About the gardener
 
