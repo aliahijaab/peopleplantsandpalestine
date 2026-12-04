@@ -24,6 +24,8 @@ səl̓ilw̓ətaʔɬ (Tsleil-Waututh) peoples and only exists because of the lear
 - [[Cultural Heritage and Memory]]
 - [[Land and Place]]
 - [[Botanical Collections and Archives]]
+- [[Ecocide in Palestine]]
+- [[Browse by Subject]]
 - [[About This Garden]]
 
 ---
