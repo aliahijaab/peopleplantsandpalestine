@@ -2,7 +2,6 @@
 ---
 title: 'The Land in Our Bones'
 resourceType: publication
-image: "images/feghali.jpg"
 tags:
   - publication
   - book
@@ -21,6 +20,7 @@ summary: 'An exploration of ancestral herbal knowledge, land-based healing pract
 themeAnnotations:
   Traditional Knowledge: 'Explores the transmission and reclamation of ancestral herbal knowledge and land-based healing practices across the Levant, situating these practices within experiences of colonization, displacement, and diaspora.'
 ---
+<img src="../images/feghali.jpg" width="250" alt="Cover of The Land in Our Bones"> 
 
 **Creator(s):** Layla K. Feghali
 
