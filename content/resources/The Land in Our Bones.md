@@ -2,7 +2,7 @@
 ---
 title: 'The Land in Our Bones'
 resourceType: publication
-image: 
+image: images/feghali.jpg
 tags:
   - publication
   - book
