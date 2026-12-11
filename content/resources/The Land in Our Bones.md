@@ -1,4 +1,3 @@
-
 ---
 title: "The Land in Our Bones"
 resourceType: publication
@@ -17,10 +16,8 @@ tags:
   - levant
   - lebanon
 summary: "An exploration of ancestral herbal knowledge, land-based healing practices, and ecological relationships across Cana’an and its diasporas."
-themeAnnotations:
-  Traditional Knowledge
+themeAnnotations: Traditional Knowledge: "Explores the transmission and reclamation of ancestral herbal knowledge and land-based healing practices across the Levant, situating these practices within experiences of colonization, displacement, and diaspora."
 ---
-
 **Creator(s):** Layla K. Feghali
 
 **Date:** 2024
