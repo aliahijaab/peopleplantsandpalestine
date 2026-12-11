@@ -1,8 +1,8 @@
 
 ---
-title: "Collective Memory and Narrative Cohesion: A Computational Study of Palestinian Refugee Oral Histories in Lebanon"
+title: 'Collective Memory and Narrative Cohesion: A Computational Study of Palestinian Refugee Oral Histories in Lebanon'
 resourceType: publication
-image: ""
+image: ''
 tags:
   - publication
   - cultural-memory
@@ -16,9 +16,9 @@ tags:
   - archives
   - palestine
   - lebanon
-summary: "A computational study of Palestinian refugee oral histories examining the relationship between geographic origin, displacement, and collective memory."
+summary: 'A computational study of Palestinian refugee oral histories examining the relationship between geographic origin, displacement, and collective memory.'
 themeAnnotations:
-  Cultural Heritage and Memory
+  Cultural Heritage and Memory: 'Examines how shared geographic origins and experiences of displacement shape collective memory among Palestinian refugees in Lebanon, drawing on oral histories as records of cultural memory.'
 ---
 
 **Creator(s):** Ghadeer Awwad, Lavinia Dunagan, David Gamba, and Tamara N. Rayan
